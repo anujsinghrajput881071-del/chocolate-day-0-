@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<title>Chocolate Day</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google Font for Line 6 -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+
+<style>
+body{
+  margin:0;
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#5d4037,#8d6e63);
+  font-family:'Segoe UI', sans-serif;
+  color:#ffffff;
+}
+.card{
+  width:90%;
+  max-width:440px;
+  background:rgba(0,0,0,0.35);
+  padding:28px;
+  border-radius:22px;
+  text-align:center;
+}
+h1{
+  font-size:26px;
+  margin-bottom:12px;
+}
+p{
+  display:none;
+  font-size:18px;
+  line-height:1.6;
+  margin-top:16px;
+}
+.line6{
+  display:none;
+  font-family:'Playfair Display', serif; /* classy & readable */
+  font-size:19px;
+  color:#ffd180; /* chocolate-gold tone */
+  margin-top:20px;
+  font-weight:600;
+  line-height:1.9;
+  text-align:center;
+}
+button{
+  margin-top:24px;
+  padding:12px 30px;
+  border:none;
+  border-radius:30px;
+  font-size:16px;
+  background:#ffffff;
+  color:#5d4037;
+  cursor:pointer;
+}
+.signature{
+  margin-top:22px;
+  font-size:16px;
+  display:none;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+<h1>For You Madam ji💝</h1>
+
+<p id="m1">Aaj Chocolate Day hai 🍫</p>
+<p id="m2">Door hokar bhi tumhara ehsaas hamesha paas rehta hai.</p>
+<p id="m3">Kuch log zindagi me khamoshi se aate hain,</p>
+<p id="m4">Aur phir har din ko khaas bana dete hain.</p>
+<p id="m5">Ye chhota sa message sirf tumhare liye…</p>
+
+<p id="m6" class="line6">
+🍫❤️<br>
+Tum paas ho to dil shaant lagta hai,<br>
+Tum muskura do to din khaas lagta hai,<br>
+Chocolate ki mithaas kuch pal ki hoti hai,<br>
+Tumhari yaad har pal saath lagta hai.
+</p>
+
+<div class="signature" id="sign">— Tumhara future husband 🩷</div>
+
+<button onclick="showMessage()">Read Message 🍫</button>
+</div>
+
+<script>
+let i=1;
+function showMessage(){
+  if(i<=5){
+    document.getElementById("m"+i).style.display="block";
+    i++;
+  } else if(i==6){
+    document.getElementById("m6").style.display="block";
+    i++;
+  } else {
+    document.getElementById("sign").style.display="block";
+  }
+}
+</script>
+
+</body>
+</html>
